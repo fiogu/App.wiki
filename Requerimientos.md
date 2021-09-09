@@ -1,6 +1,6 @@
 | Código| Tipo | Descripción  | Usuario Funcional| Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|--------------------------------|    
-| RQ01 | Funcional| Se deseo tener un login, en donde se pueda tener perfilamiento de usuario. Los cuales tendrán diferentes interfaz y funcionalidades.|  Camilo Riaño| Cesar Cifuentes|
+| RQ01 | Funcional| Se desea tener un login, en donde se pueda tener perfilamiento de usuario. Los cuales tendrán diferentes interfaz y funcionalidades.|  Camilo Riaño| Cesar Cifuentes|
 | RQ02 | Funcional| El usuario administrador podrá agregar, editar y eliminar  productos y menús nuevos a la aplicación, ver el historial de las ventas. |  Camilo Riaño| Cesar Cifuentes|
 | RQ02 | Funcional| El usuario normal podrá agregar productor a pedido en curso, visualizar y generar el total de cada compra|  Camilo Riaño| Cesar Cifuentes|
 | RQ03 | Funcional| En la ventana de agregar, eliminar y editar un producto se deben tener los siguientes datos, "Nombre del producto", "Tipo del producto", "fecha de caducidad", "Cantidad"|  Camilo Riaño| Cesar Cifuentes|
