@@ -1,0 +1,1 @@
+Crear una aplicación para gestionar un menú para pedidos, crear un nuevo menú, y a partir de este, se podrá seleccionar y generar un valor a pagar por cada mesa.
