@@ -4,7 +4,7 @@
 | *Campo| **Información*|
 | -----| ---- |
 | Autor | Cesar Cifuentes - 01/10/2021 |
-| Nombre | Autenticar Administrador|
+| Nombre | Autenticar |
 | Descripción | Se debe autenticar al usuario y así validar que tipo de usuario es, y determinar que características le cargaran en la siguiente ventana, si se equivoca con el usuario y/o la contraseña, debe aparecer una ventana emergente con el siguiente mensaje "Intente nuevamente". |
 | Datos entrada| usuario, clave |
 | Datos salida| N/A |
