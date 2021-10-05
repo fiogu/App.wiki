@@ -18,21 +18,7 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Digita los datos |  |
-| 2. Hacer click sobre botón "INGRESAR"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que los datos estén digitados correctamente |
-| | 5. Persistir la información, y devolver mensaje de éxito |
-| | 6. Mostrar en pantalla el mensaje de éxito |
+| 1. Seleccionar un botón |  |
 
-## Excepciones
-
-| Paso | Solución|
-| :---         |     :---:      |  
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de acceso|
-| 4. Los datos no son correctos| 4.1. No digito datos correctamente|
-|  | 3.2. Mensaje en pantalla "Nombre de usuario y/o contraseña incorrecta, favor validar nuevamente"|
-|  | 3.3. Volver a la pantalla de acceso|
 
 [Volver a los casos de uso](Casos_De_Uso)
