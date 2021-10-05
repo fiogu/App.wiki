@@ -35,7 +35,16 @@
 | -----| ---- |
 | 3. Borrar Producto |  |
 | | 3.1. Seleccionar producto de la tabla |
-| | 2.2. dar clic en Borrar Producto |
+| | 3.2. dar clic en Borrar Producto |
+
+## Excepciones
+
+| Paso | Solución|
+| :---         |     :---:      |  
+| 4. Los datos no son vacíos | 3.1. No almaceno  |
+|  | 3.2. Mensaje en pantalla "Datos vacíos"|
+| 5. Los datos no son correctos| 4.1. la cantidad y el valor debe de ser un dato numero |
+
 
 
 
