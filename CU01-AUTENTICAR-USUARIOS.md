@@ -1,4 +1,4 @@
-### Autenticar Administrador.
+### Autenticar.
 ## Identificación
 
 | *Campo| **Información*|
