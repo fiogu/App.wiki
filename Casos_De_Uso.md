@@ -2,7 +2,7 @@
 | :---         |     :---:      |          ---: |
 |[CU01](CU01_AUTENTICAR_USUARIOS)|Autenticar Usuarios |Alta|
 |[CU02](CU02_MENUS_ADMINISTRADOR)|Menú Administrador |Media|
-|[CU03](Menu)|Ventana Menú |Media|
+|[CU03](CU02_MENUS)|Ventana Menú |Media|
 |[CU04](CU04-AUTENTICAR-ADMINISTRADOR)|Autenticar Administrador |Media|
 |[CU05](CU05-AUTENTICAR-ADMINISTRADOR)|Autenticar Administrador |Media|
 |[CU06](CU06-AUTENTICAR-ADMINISTRADOR)|Autenticar Administrador |Media|
