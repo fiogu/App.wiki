@@ -9,3 +9,10 @@
 * [Plan de pruebas](Plan_Pruebas)
 * [Modelo persistencia](Modelo_persistencia)
 * [Mapa de navegación](Mapa_navegacion)
+#### Construcción
+* [Url Entrega](Url)
+* [Resultado de ejecución de pruebas](Pruebas)
+* [Url Ajustes Pruebas](Ajustes)
+#### Implementación 
+* [Url producción](Url_produccion)
+* [Acta de entrega](Acta_entrega)
