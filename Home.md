@@ -1,3 +1,3 @@
 Proyecto
-* [Requerimientos]
-* [Requisitos]
+* [Requerimientos](https://github.com/fiogu/App/wiki/Requerimientos)
+* [Requisitos](Requisitos)
