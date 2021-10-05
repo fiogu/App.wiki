@@ -8,3 +8,4 @@
 * [Diagrama de clases](Diagrama_Clases)
 * [Plan de pruebas](Plan_Pruebas)
 * [Modelo persistencia](Modelo_persistencia)
+* [Mapa de navegación](Mapa_navegacion)
