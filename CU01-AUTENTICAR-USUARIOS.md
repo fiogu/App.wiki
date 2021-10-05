@@ -35,4 +35,4 @@
 |  | 3.2. Mensaje en pantalla "Nombre de usuario y/o contraseña incorrecta, favor validar nuevamente"|
 |  | 3.3. Volver a la pantalla de acceso|
 
-[Volver a los casos de uso](CasosDeUso)
+[Volver a los casos de uso](Casos_De_Uso)
