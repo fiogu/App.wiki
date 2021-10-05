@@ -1,6 +1,6 @@
 |  *Código| **Nombre Corto| **Prioridad*|
 | :---         |     :---:      |          ---: |
-|[CU01](CU01-AUTENTICAR-ADMINISTRADOR)|Autenticar Administrador |Media|
+|[CU01](CU01-AUTENTICAR-USUARIOS)|Autenticar Usuarios |Alta|
 |[CU02](CU02-AUTENTICAR-ADMINISTRADOR)|Autenticar Administrador |Media|
 |[CU03](CU03-AUTENTICAR-ADMINISTRADOR)|Autenticar Administrador |Media|
 |[CU04](CU04-AUTENTICAR-ADMINISTRADOR)|Autenticar Administrador |Media|
