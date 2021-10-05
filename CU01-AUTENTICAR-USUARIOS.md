@@ -3,16 +3,16 @@
 
 | *Campo| **Información*|
 | -----| ---- |
-| Autor | Camilo Riaño - 29/09/2021 |
+| Autor | Cesar Cifuentes - 01/10/2021 |
 | Nombre | Autenticar Administrador|
-| Descripción | Se debe autenticar a un único administrador con un nombre de usuario y una clave de mínimo 8 caracteres. Si se autentica lo redirige a la pantalla de opciones del administrador, si no lo deja en la pantalla de autenticación y presenta mensaje en pantalla "Verifique nombre de usuario y clave, intente de nuevo"  |
-| Datos entrada| usuario del administrador, clave |
+| Descripción | Se debe autenticar al usuario y así validar que tipo de usuario es, y determinar que características le cargaran en la siguiente ventana, si se equivoca con el usuario y/o la contraseña, debe aparecer una ventana emergente con el siguiente mensaje "Intente nuevamente". |
+| Datos entrada| usuario, clave |
 | Datos salida| N/A |
-| Actor | Administrador |
+| Actor | Administrador y vendedor |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | Estar registrado correctamente para tener acceso al perfil|
 | Postcondiciones | N/A |
-| Mockup| ![VAcceso](https://user-images.githubusercontent.com/90293345/135296988-8be8df1e-8540-40c9-9921-62aa06e76c16.PNG)|
+| Mockup| ![LOGIN](https://user-images.githubusercontent.com/16240847/136103378-c3ca707b-eb81-408c-8ee6-eda8f247b7c9.png)|
 
 ## Flujo
 
